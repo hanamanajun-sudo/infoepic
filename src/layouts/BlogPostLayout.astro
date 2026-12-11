@@ -7,6 +7,7 @@ import ScrollToTop from '../components/ScrollToTop.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import RelatedPosts from '../components/RelatedPosts.astro';
 import ShareButtons from '../components/ShareButtons.astro';
+import GamePromoBanner from '../components/GamePromoBanner.astro';
 
 interface Heading {
   depth: number;
@@ -112,6 +113,8 @@ const jsonLd = {
       </div>
 
       <ShareButtons title={title} slug={slug} />
+
+      <GamePromoBanner />
 
       <div data-pagefind-ignore>
         <RelatedPosts posts={relatedPosts} />
