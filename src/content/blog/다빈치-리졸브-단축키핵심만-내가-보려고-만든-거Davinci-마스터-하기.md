@@ -80,9 +80,8 @@ draft: false
 
 (삭제 된 공간 놔둠)
 
-> **단축키:  
-> ****Backspace  
-> **
+> **단축키:**  
+> **Backspace**
 
 ---
 
