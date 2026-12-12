@@ -33,10 +33,34 @@ interface Props {
   headings?: Heading[];
   category?: string;
   thumbnail?: string;
+  /** Raw markdown/MDX body, used to avoid showing the same image twice. */
+  body?: string;
   relatedPosts?: RelatedPost[];
 }
 
-const { title, description, slug, pubDate, updatedDate, headings = [], category, thumbnail, relatedPosts = [] } = Astro.props;
+const { title, description, slug, pubDate, updatedDate, headings = [], category, thumbnail, body, relatedPosts = [] } = Astro.props;
+
+// 본문에 대표 이미지가 이미 들어 있으면 상단 대표 이미지 블록을 생략한다(중복 노출 방지).
+// 한글 파일명은 URL 인코딩 형태로 본문/프론트매터에 섞여 들어올 수 있어 양쪽을 정규화해 비교한다.
+function safeDecode(value: string): string {
+  try {
+    return decodeURI(value.replace(/%(?![0-9A-Fa-f]{2})/g, '%25'));
+  } catch {
+    return value;
+  }
+}
+
+const heroPath = thumbnail ? safeDecode(thumbnail).trim() : '';
+const rawBody = body ?? '';
+const bodyVariants = [rawBody, safeDecode(rawBody)];
+const heroVariants = heroPath
+  ? [heroPath, encodeURI(heroPath), encodeURIComponent(heroPath)]
+  : [];
+const bodyHasHero = Boolean(
+  heroPath &&
+  bodyVariants.some((text) => heroVariants.some((path) => path && text.includes(path))),
+);
+const showThumbnail = Boolean(thumbnail && !bodyHasHero);
 
 const SITE = 'https://infoepic.com';
 const formattedDate = pubDate
@@ -95,7 +119,7 @@ const jsonLd = {
         </div>
       </header>
 
-      {thumbnail && (
+      {showThumbnail && thumbnail && (
         <img
           src={thumbnail}
           alt={title}
