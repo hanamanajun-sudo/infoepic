@@ -1,0 +1,18 @@
+# infoepic
+
+컴퓨터 팁, 신조어 뜻, SNS 사용법, 생활 상식까지 검색해서 바로 써먹을 수 있는 IT·생활 정보 블로그입니다.
+
+## 대표 페이지
+- [홈](https://infoepic.com): 최신 글 목록
+- [소개](https://infoepic.com/about): infoepic.com 소개
+- [신조어·뜻](https://infoepic.com/category/%EC%8B%A0%EC%A1%B0%EC%96%B4): 신조어와 줄임말 뜻 풀이
+- [생활·상식](https://infoepic.com/category/%EC%83%9D%ED%99%9C): 일상 생활 상식
+- [엔터·이슈](https://infoepic.com/category/%EC%97%94%ED%84%B0): 연예·방송 이슈
+- [AI·신기술](https://infoepic.com/category/ai): AI 서비스 사용법과 후기
+- [IT·컴퓨터](https://infoepic.com/category/it): 컴퓨터·스마트폰 활용 팁
+- [유튜브·SNS](https://infoepic.com/category/sns): 유튜브·인스타그램 사용법
+- [유튜브 프리미엄 가격·라이트 차이](https://infoepic.com/entry/%EC%9C%A0%ED%8A%9C%EB%B8%8C-%ED%94%84%EB%A6%AC%EB%AF%B8%EC%97%84-%EA%B0%80%EA%B2%A9-%EB%9D%BC%EC%9D%B4%ED%8A%B8-%EC%B0%A8%EC%9D%B4-%EA%B0%80%EC%A1%B1%EC%9A%94%EA%B8%88%EC%A0%9C): 2026년 12월 기준 유튜브 프리미엄 요금표와 라이트 차이
+- [결혼 축의금 얼마?](https://infoepic.com/entry/%EA%B2%B0%ED%98%BC-%EC%B6%95%EC%9D%98%EA%B8%88-%EC%96%BC%EB%A7%88-%EA%B8%B0%EC%A4%80-%EB%B3%84-%EC%95%A1%EC%88%98-%EB%94%B1%EC%A0%95%EB%A6%AC-3%EB%A7%8C%EC%9B%90-%EB%B6%80%ED%84%B0): 관계별 적정 축의금 액수 정리
+
+## 소개
+컴퓨터·스마트폰 활용 팁, 신조어 뜻, SNS 사용법, 생활 상식 등 실생활에 도움이 되는 정보를 검색해서 바로 써먹을 수 있게 정리해 올리는 블로그입니다. IT·AI·엔터·생활 카테고리로 글을 나눠 제공합니다.
