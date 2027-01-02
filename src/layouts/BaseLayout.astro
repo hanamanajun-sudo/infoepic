@@ -24,7 +24,19 @@ const canonicalUrl = slug
   ? `${SITE}/entry/${slug}`
   : `${SITE}${Astro.url.pathname}`;
 
-const ogImageUrl = ogImage ?? `${SITE}/og-default.png`;
+// og:image·twitter:image는 절대 URL이어야 한다. 상대 경로(/images/...)로 들어온 썸네일은 사이트 도메인을 붙여
+// 절대 URL로 바꾸고, 이미 http(s)://로 시작하면 그대로 둔다. 썸네일이 없으면 기본 이미지로 폴백한다.
+function resolveOgImage(image?: string): string {
+  const raw = image?.trim();
+  if (!raw) return `${SITE}/og-default.png`;
+  try {
+    return new URL(raw, `${SITE}/`).toString();
+  } catch {
+    return `${SITE}/og-default.png`;
+  }
+}
+
+const ogImageUrl = resolveOgImage(ogImage);
 ---
 
 <!doctype html>

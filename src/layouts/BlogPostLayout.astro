@@ -90,7 +90,7 @@ const jsonLd = {
 };
 ---
 
-<BaseLayout title={title} description={description} slug={slug} pubDate={pubDate}>
+<BaseLayout title={title} description={description} slug={slug} pubDate={pubDate} ogImage={thumbnail}>
   <Fragment slot="head">
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   </Fragment>
